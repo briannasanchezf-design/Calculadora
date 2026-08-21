@@ -1,0 +1,15 @@
+C:\Users\brian\RiderProjects\Calculadora\Ejercicios\BrianSuma\bin\Debug\net10.0\BrianSuma.exe
+C:\Users\brian\RiderProjects\Calculadora\Ejercicios\BrianSuma\bin\Debug\net10.0\BrianSuma.deps.json
+C:\Users\brian\RiderProjects\Calculadora\Ejercicios\BrianSuma\bin\Debug\net10.0\BrianSuma.runtimeconfig.json
+C:\Users\brian\RiderProjects\Calculadora\Ejercicios\BrianSuma\bin\Debug\net10.0\BrianSuma.dll
+C:\Users\brian\RiderProjects\Calculadora\Ejercicios\BrianSuma\bin\Debug\net10.0\BrianSuma.pdb
+C:\Users\brian\RiderProjects\Calculadora\Ejercicios\BrianSuma\obj\Debug\net10.0\BrianSuma.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brian\RiderProjects\Calculadora\Ejercicios\BrianSuma\obj\Debug\net10.0\BrianSuma.AssemblyInfoInputs.cache
+C:\Users\brian\RiderProjects\Calculadora\Ejercicios\BrianSuma\obj\Debug\net10.0\BrianSuma.AssemblyInfo.cs
+C:\Users\brian\RiderProjects\Calculadora\Ejercicios\BrianSuma\obj\Debug\net10.0\BrianSuma.csproj.CoreCompileInputs.cache
+C:\Users\brian\RiderProjects\Calculadora\Ejercicios\BrianSuma\obj\Debug\net10.0\BrianSuma.sourcelink.json
+C:\Users\brian\RiderProjects\Calculadora\Ejercicios\BrianSuma\obj\Debug\net10.0\BrianSuma.dll
+C:\Users\brian\RiderProjects\Calculadora\Ejercicios\BrianSuma\obj\Debug\net10.0\refint\BrianSuma.dll
+C:\Users\brian\RiderProjects\Calculadora\Ejercicios\BrianSuma\obj\Debug\net10.0\BrianSuma.pdb
+C:\Users\brian\RiderProjects\Calculadora\Ejercicios\BrianSuma\obj\Debug\net10.0\BrianSuma.genruntimeconfig.cache
+C:\Users\brian\RiderProjects\Calculadora\Ejercicios\BrianSuma\obj\Debug\net10.0\ref\BrianSuma.dll
